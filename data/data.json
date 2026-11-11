@@ -1,0 +1,1269 @@
+{
+  "_note": "Cadangan lokal/GitHub Pages dari database artifact (koleksi ref), disinkronkan 2026-11-11. Versi artifact membaca database; file ini dipakai bila dibuka via Live Server. Periode HBA/HMA terbaru di urutan pertama.",
+  "updated": "2026-11-11",
+  "hbaPeriods": [
+    {
+      "date": "2026-11-01",
+      "hba": 125.6,
+      "hba1": 97.85,
+      "hba2": 69.28,
+      "hba3": 46.64
+    },
+    {
+      "date": "2026-10-15",
+      "hba": 126.81,
+      "hba1": 93.62,
+      "hba2": 66.1,
+      "hba3": 45.53
+    },
+    {
+      "date": "2026-10-01",
+      "hba": 122.52,
+      "hba1": 90.6,
+      "hba2": 63.45,
+      "hba3": 43.84
+    }
+  ],
+  "hmaPeriods": [
+    {
+      "co": 37194,
+      "cr": 6.37,
+      "date": "2026-11-01",
+      "fe": 1.31,
+      "ni": 15478.67
+    },
+    {
+      "co": 41047.33,
+      "cr": 6.37,
+      "date": "2026-10-01",
+      "fe": 1.45,
+      "ni": 16322.67
+    },
+    {
+      "co": 52704.33,
+      "cr": 6.37,
+      "date": "2026-09-15",
+      "fe": 1.47,
+      "ni": 16698
+    }
+  ],
+  "indices": [
+    {
+      "code": "NEWC",
+      "gcv": 6322,
+      "label": "NEWC",
+      "last": 148.54,
+      "wow": -2.87
+    },
+    {
+      "code": "ICI1",
+      "gcv": 6500,
+      "label": "ICI 1",
+      "last": 141.64,
+      "wow": 0.35
+    },
+    {
+      "code": "ICI2",
+      "gcv": 5800,
+      "label": "ICI 2",
+      "last": 122.48,
+      "wow": 1.01
+    },
+    {
+      "code": "ICI3",
+      "gcv": 5000,
+      "label": "ICI 3",
+      "last": 101.22,
+      "wow": 1.01
+    },
+    {
+      "code": "ICI4",
+      "gcv": 4200,
+      "label": "ICI 4",
+      "last": 79.22,
+      "wow": 0.39
+    },
+    {
+      "code": "ICI5",
+      "gcv": 3400,
+      "label": "ICI 5",
+      "last": 52.9,
+      "wow": 0.2
+    },
+    {
+      "code": "M42",
+      "gcv": 4200,
+      "label": "M42",
+      "last": 78.53,
+      "wow": 1.15
+    },
+    {
+      "code": "M50",
+      "gcv": 5000,
+      "label": "M50",
+      "last": 100.43,
+      "wow": 1.29
+    },
+    {
+      "code": "M58",
+      "gcv": 5800,
+      "label": "M58",
+      "last": 121.04,
+      "wow": -0.43
+    }
+  ],
+  "indicesAsOf": "2026-11-06",
+  "indexHistory": {
+    "asOf": "2026-11-06",
+    "dates": [
+      "2026-05-01",
+      "2026-05-08",
+      "2026-05-15",
+      "2026-05-22",
+      "2026-05-29",
+      "2026-06-05",
+      "2026-06-12",
+      "2026-06-19",
+      "2026-06-26",
+      "2026-07-03",
+      "2026-07-10",
+      "2026-07-17",
+      "2026-07-24",
+      "2026-07-31",
+      "2026-08-07",
+      "2026-08-14",
+      "2026-08-21",
+      "2026-08-28",
+      "2026-09-04",
+      "2026-09-11",
+      "2026-09-18",
+      "2026-09-25",
+      "2026-10-02",
+      "2026-10-09",
+      "2026-10-16",
+      "2026-10-23",
+      "2026-10-30",
+      "2026-11-06"
+    ],
+    "series": {
+      "ICI1": [
+        120.99,
+        122.1,
+        122.98,
+        124.52,
+        125.47,
+        127,
+        129.46,
+        128.9,
+        127.08,
+        126.48,
+        125.81,
+        125.47,
+        125.22,
+        125.34,
+        125.83,
+        126.27,
+        127.44,
+        129.29,
+        132.38,
+        134.87,
+        136.89,
+        137.57,
+        138.35,
+        139.32,
+        140.25,
+        141.14,
+        141.29,
+        141.64
+      ],
+      "ICI2": [
+        92.88,
+        94.35,
+        102.21,
+        104.75,
+        106.26,
+        107.32,
+        108.3,
+        107.48,
+        105.42,
+        103.67,
+        102.45,
+        101.82,
+        101.46,
+        101.66,
+        101.83,
+        102.34,
+        103.04,
+        104.34,
+        108.71,
+        111.52,
+        113.53,
+        113.98,
+        114.93,
+        115.93,
+        118.52,
+        120.96,
+        121.47,
+        122.48
+      ],
+      "ICI3": [
+        79.07,
+        80.74,
+        82.74,
+        83.55,
+        85.07,
+        86.25,
+        86.81,
+        85.54,
+        84.83,
+        84.03,
+        82.76,
+        82.1,
+        82.04,
+        82.17,
+        82.64,
+        83.57,
+        84.52,
+        85.73,
+        89.79,
+        93.43,
+        94.67,
+        95.11,
+        95.96,
+        96.81,
+        99.1,
+        99.98,
+        100.21,
+        101.22
+      ],
+      "ICI4": [
+        61.82,
+        63.56,
+        64.32,
+        64.43,
+        65.88,
+        67.05,
+        67.79,
+        67.26,
+        65.92,
+        64.59,
+        63.18,
+        62.83,
+        62.48,
+        62.64,
+        63.32,
+        64.55,
+        65.65,
+        68.02,
+        73.15,
+        76.4,
+        76.99,
+        77.01,
+        77.14,
+        77.66,
+        78.91,
+        79.19,
+        78.83,
+        79.22
+      ],
+      "ICI5": [
+        37.46,
+        37.78,
+        39.48,
+        40.55,
+        41.02,
+        41.41,
+        41.91,
+        41.85,
+        41.54,
+        40.98,
+        40.28,
+        40,
+        39.86,
+        39.67,
+        39.84,
+        40.22,
+        40.71,
+        41.45,
+        43.23,
+        44.78,
+        47.77,
+        48.74,
+        48.24,
+        50.13,
+        51.4,
+        52.51,
+        52.7,
+        52.9
+      ],
+      "M42": [
+        61.07,
+        63.04,
+        63.69,
+        63.67,
+        65.31,
+        66.14,
+        66.9,
+        66.13,
+        63.89,
+        63.06,
+        61.55,
+        62.06,
+        62.09,
+        62.16,
+        63.85,
+        64.97,
+        65.83,
+        68.42,
+        71.74,
+        77.87,
+        76.24,
+        76.35,
+        76.85,
+        78.44,
+        78.55,
+        78.3,
+        77.38,
+        78.53
+      ],
+      "M50": [
+        78.74,
+        79.74,
+        81.98,
+        83.07,
+        84.68,
+        85.28,
+        85.65,
+        85.5,
+        83.55,
+        83.28,
+        81.95,
+        82.1,
+        81.53,
+        81.79,
+        82.29,
+        83.05,
+        84.29,
+        88.8,
+        92.5,
+        97.72,
+        95.29,
+        94.73,
+        96.63,
+        97.37,
+        99.77,
+        99.21,
+        99.14,
+        100.43
+      ],
+      "M58": [
+        92.92,
+        102.12,
+        102.82,
+        105.24,
+        107.79,
+        106.98,
+        107.49,
+        106.9,
+        104.94,
+        103.31,
+        102.02,
+        102.66,
+        102.37,
+        101.19,
+        102.34,
+        102.95,
+        103.32,
+        104.84,
+        112.77,
+        112.49,
+        112.72,
+        112.43,
+        115.26,
+        115.46,
+        123.47,
+        121.5,
+        121.47,
+        121.04
+      ],
+      "NEWC": [
+        131.67,
+        130.75,
+        129.77,
+        133.64,
+        133.87,
+        146.7,
+        152.75,
+        140.5,
+        133.14,
+        129.14,
+        128.93,
+        129.42,
+        132.76,
+        131.44,
+        127.41,
+        127.53,
+        132.19,
+        137.71,
+        144.15,
+        148.29,
+        142.42,
+        143.7,
+        147.75,
+        149.32,
+        150.22,
+        153.42,
+        151.41,
+        148.54
+      ]
+    },
+    "source": "MAVIS index_actual_daily, cetakan Jumat (via Coal Index Weekly)"
+  },
+  "sentiment": {
+    "asOf": "2026-11-11",
+    "briefs": [
+      {
+        "date": "2026-11-11",
+        "dateLabel": "11 November 2026",
+        "netView": "Tight Indonesian spot supply, Chinese restocking and LNG-to-coal switching support prices; weak Atlantic demand and buyer resistance cap the upside.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Barge limits and tight spot cargoes curb Indonesian activity",
+            "n": 1,
+            "newsDate": "10 Nov",
+            "source": "Argus",
+            "summary": "Low Barito water limits barging and December-January spot cargoes are tight; low-CV offers around $81/t fob Kalimantan, $3/t above ICI4.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25723104"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "China buyers reject miners' 2027 contract waivers",
+            "n": 2,
+            "newsDate": "10 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "Producers sought release from contracted volumes if quotas are cut; Chinese buyers refuse after this year's disruptions, putting 2027 talks at risk.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/127335/buyer-china-tolak-tuntutan-waiver-kontrak-penambang-batu-bara-ri"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Yudean tender seeks Indonesian coal for Nov-Dec",
+            "n": 3,
+            "newsDate": "10 Nov",
+            "source": "Argus",
+            "summary": "Tender for NAR 2,800-5,500 kcal/kg Indonesian and Australian coal closed 11 Nov; Chinese utilities are restocking after a cold wave.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25722898"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green"
+            ],
+            "headline": "BMI sees strong Q4 coal demand on LNG switching",
+            "n": 4,
+            "newsDate": "10 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "Damage at Qatar's Ras Laffan removed about 17% of its LNG exports and Hormuz disruption adds to the gas deficit, shifting buyers to coal.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/127231/gegara-gas-mahal-permintaan-batu-bara-bakal-kian-menguat-q4-2026"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green"
+            ],
+            "headline": "Pakistan to sustain elevated coal burn on LNG crunch",
+            "n": 5,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "QatarEnergy's force majeure on term LNG runs through December; Pakistan's coal imports hit a five-year high in September.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25714621"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "red"
+            ],
+            "headline": "ARA coal stocks reach highest since late August",
+            "n": 6,
+            "newsDate": "10 Nov",
+            "source": "Argus",
+            "summary": "Stocks rose 410,000t to 4.23mn t on Colombian arrivals; buyers have not returned to the spot market despite the price correction.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25724644"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Coal exports to go through DSI/NADI platform from 1 Jan 2027",
+            "n": 7,
+            "newsDate": "10 Nov",
+            "source": "SMM",
+            "summary": "DSI starts as a document-review intermediary only, adding a mandatory step before customs; pilot from 15 Dec, review time limit still unannounced.",
+            "url": "https://news.metal.com/newscontent/2YYBQDT3VD7JBGEWMWYAH6MPIUGG2PZ6DC4F33Y-smm-analysis-latest-progress-on-indonesia-dsi-single-intermediary-export-process-clarified-for-january-1-2027"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "red"
+            ],
+            "headline": "API 2 futures fall with energy complex",
+            "n": 8,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "API 2 fell $4.20/t on average, with December at $129.90/t, as weak energy markets and ARA short positions added pressure.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25705910"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "API 2 futures rebound after weeks of decline",
+            "n": 9,
+            "newsDate": "10 Nov",
+            "source": "Argus",
+            "summary": "December rose $2.15/t to $132.05/t after falling from $154.30/t on 19 Oct, though physical markets are still weak.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25717446"
+          }
+        ],
+        "signal": "Mixed Signals"
+      },
+      {
+        "date": "2026-11-10",
+        "dateLabel": "10 November 2026",
+        "netView": "Indonesian and Asian demand and BMI's upgrade support prices; weaker Atlantic futures and DSI export uncertainty cap gains.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Indonesian power-sector coal demand to rise by 20mn t",
+            "n": 1,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "PLN EPI expects 174mn t in 2027, up from 154mn t; medium-CV coal leads and 16 plants will switch towards lower-CV coal.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25713954"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "China's Huaneng seeks seaborne thermal coal for Nov-Jan",
+            "n": 2,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "Tender for up to 824,000t of NAR 3,000-5,500 with Indonesia an allowed origin; a prior Indonesian NAR 3,800 cargo was reportedly at Yn702.50/t ddp.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25712753"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Pakistan to sustain coal burn on unresolved LNG crunch",
+            "n": 3,
+            "newsDate": "10 Nov",
+            "source": "Argus",
+            "summary": "QatarEnergy extended its LNG force majeure through December; Pakistan's September coal-fired output rose 56% year on year to 4.83GW.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25714621"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "S Korea delays Taean 2 coal unit closure to Mar 2028",
+            "n": 4,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "The 500MW unit, due to retire in December 2026, stays online as gas replacements slip; supports Korean coal demand.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25714546"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Japan's Kansai to restart Takahama No.3 nuclear reactor",
+            "n": 5,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "The 870MW unit begins test generation on 13 Nov, with normal operation targeted for 8 Dec; slightly eases fossil fuel demand.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25712942"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Coal exports to go through PT DSI from 1 Jan 2027",
+            "n": 6,
+            "newsDate": "9 Nov",
+            "source": "CNBC Indonesia",
+            "summary": "From 1 Jan 2027 DSI will run exports via its NADI portal with price and quality checks; it says negotiations and cargo flows will not be blocked.",
+            "url": "https://www.cnbcindonesia.com/news/20261109080559-4-783394/ekspor-batu-bara-cpo-lewat-dsi-resmi-1-januari-2027-ini-caranya"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Kyrgyzstan to extend coal export curbs",
+            "n": 7,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "A further six-month ban on road exports is planned to secure winter supply; exemptions for crossings into China stay in place.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25714554"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "green"
+            ],
+            "headline": "BMI lifts 2026 coal price forecast to US$134/t",
+            "n": 8,
+            "newsDate": "9 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "Forecast raised from US$115/t on LNG-to-coal switching in Asia; Newcastle averages about US$133/t year to date versus US$106/t in 2025.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/127172/harga-batu-bara-2026-diramal-us-134-ton-efek-peralihan-dari-lng"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "red",
+              "yellow"
+            ],
+            "headline": "Atlantic thermal coal futures fall with energy complex",
+            "n": 9,
+            "newsDate": "9 Nov",
+            "source": "Argus",
+            "summary": "API 2 fell $4.20/t on average; cif ARA NAR 6,000 was assessed at $131.29/t versus $134.59/t on Friday as gas prices eased.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25705910"
+          }
+        ],
+        "signal": "Cautiously Bullish"
+      },
+      {
+        "date": "2026-11-09",
+        "dateLabel": "9 November 2026",
+        "netView": "Indonesian supply control and Chinese winter demand offset weaker Atlantic and Korean benchmarks.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Indonesia coal prices edge higher on supply concerns",
+            "n": 1,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "Tight RKAB control signals tighter 2027 supply, supporting offers; Chinese utilities resist spot cargoes, capping gains.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25701118"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "China coal prices rise on winter demand outlook",
+            "n": 2,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "Domestic NAR 5,500 rose Yn11.92/t to Yn1,019.17/t ($151.73/t) as cold weather lifted winter demand despite Shanxi's output push.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25701033"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Asia-Pacific high-ash prices rise on Chinese buying",
+            "n": 3,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "NAR 5,500 fob Newcastle up $1.95/t to $114.07/t on Chinese buying; elevated Gladstone vessel queues tighten supply.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25701103"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "China coal port arrivals fall 7% week on week",
+            "n": 4,
+            "newsDate": "8 Nov",
+            "source": "SMM",
+            "summary": "Arrivals of 7.87mn t, down 7% WoW and 3% YoY; global departures fell 9% to 28.52mn t, signalling softer inbound volumes.",
+            "url": "https://news.metal.com/newscontent/SSHXOIBXBWKUFLFK2KU2YQVCA24I24DDELY3XFI-smm-coal-and-coke-shipping-chinas-coal-port-arrivals-last-week-were-787-million-mt-down-7-wow-and-down-3-yoy"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "ESDM to evaluate high 2027 RKAB quota requests",
+            "n": 5,
+            "newsDate": "6 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "DG Minerba says requested 2027 quotas are too high and will be trimmed to real needs; tighter quotas support prices.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/127015/permintaan-penambang-batu-bara-tinggi-esdm-janji-evaluasi-kuota"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow",
+              "green"
+            ],
+            "headline": "DSI to be sole export intermediary; ET needs extension",
+            "n": 6,
+            "newsDate": "8 Nov",
+            "source": "Kontan",
+            "summary": "DSI only reviews export documents; commercial terms and DMO unchanged. ET expires 31 Dec 2026: pre-June 2026 ET auto-extended, newer ET must re-register.",
+            "url": "https://nasional.kontan.co.id/news/mulai-2027-ekspor-batubara-dan-sawit-wajib-lewat-dsi-ini-skema-barunya"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Northeast Asian thermal coal prices diverge",
+            "n": 7,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "NAR 5,800 cfr South Korea fell $7.34/t to $143.36/t on tenders; Koen awarded Indonesian NAR 4,350 at $94/t fob.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25702756"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "yellow",
+              "green"
+            ],
+            "headline": "Russian thermal coal prices rebound in Asia",
+            "n": 8,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "Fob Vostochny NAR 6,000 up $1.58/t to $127.50/t; cargoes sold at $149/t cif South Korea. Competing supply firms up.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25702695"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "red",
+              "yellow"
+            ],
+            "headline": "Atlantic coal prices soften, sentiment still fair",
+            "n": 9,
+            "newsDate": "6 Nov",
+            "source": "Argus",
+            "summary": "API 2 slid from about $143/t to $134.50/t for December, the lowest since late September; front-month futures fell $3.62/t.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25702724"
+          }
+        ],
+        "signal": "Mixed Signals, Mildly Bullish"
+      },
+      {
+        "date": "2026-11-06",
+        "dateLabel": "6 November 2026",
+        "netView": "Tight Indonesian supply and Asian tender demand support prices; rising China stocks, 2027 quota talk and weaker Atlantic futures cap gains.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green"
+            ],
+            "headline": "Indonesian coal trading subdued as miners await 2027 quotas",
+            "n": 1,
+            "newsDate": "5 Nov",
+            "source": "Argus",
+            "summary": "Producers hold back offers while ESDM processes RKAB applications. GAR 4,200 traded at ICI 4 +$1.75-2.65/t; a CEI tender netback was about $81.75/t FOB.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25690553"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "PTBA 9M26 output falls 4% to 34.41mn t; FY sales guidance cut",
+            "n": 2,
+            "newsDate": "5 Nov",
+            "source": "SMM",
+            "summary": "Q1 rain hit output, but Q3 reached a record 14.96mn t. Full-year sales now seen at about 48mn t vs a 50mn t target; average selling price up about 11%.",
+            "url": "https://news.metal.com/newscontent/104207640-smm-coal-flash-ptbas-9m26-coal-production-falls-4-yoy-to-3441-million-tonnes"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "China's Huaneng seeks 364,000t of Indonesian coal",
+            "n": 3,
+            "newsDate": "5 Nov",
+            "source": "Petromindo",
+            "summary": "One of China's largest state power producers has opened a new purchase round for Indonesian coal. Specifications and timing are not visible.",
+            "url": "https://www.petromindo.com/news/article/huaneng-seeks-364-000-tonnes-of-indonesian-coal"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Qinhuangdao coal stocks rise to 6.1mn t as winds cut loadings",
+            "n": 4,
+            "newsDate": "5 Nov",
+            "source": "Argus",
+            "summary": "Coastal utility burn eased to 1.97mn t/d and their stocks rose to 35.87mn t. Domestic NAR 5,500 coal fell Yn21.50 to Yn1,007/t.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25690137"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Korea's Kospo tenders for 2.08mn t of low-CV coal for 2027-30",
+            "n": 5,
+            "newsDate": "5 Nov",
+            "source": "Argus",
+            "summary": "Two tenders for NAR 3,800-5,500 coal close on 10 Nov. Indonesian cargoes would load in December; Russian coal is excluded.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25691546"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Richards Bay stocks rise as rail deliveries stay near record",
+            "n": 6,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "Rail delivered 1.42mn t, stocks reached 4.59mn t and exports 1.37mn t. South Korea is buying more South African coal as Indonesian supply is uncertain.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25680629"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Industry urges 2027 coal output cap near 700-720mn t",
+            "n": 7,
+            "newsDate": "5 Nov",
+            "source": "Bisnis.com",
+            "summary": "APBI and IMEF warn that weaker China and India imports argue for restraint. The ESDM minister has signalled a higher quota while prices are strong.",
+            "url": "https://ekonomi.bisnis.com/read/20261105/44/2018414/menjaga-kendali-produksi-batu-bara-saat-harga-membara"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Indonesian think tank revives coal export tax plan",
+            "n": 8,
+            "newsDate": "5 Nov",
+            "source": "Argus",
+            "summary": "SUSTAIN estimates a duty could raise about Rp97.4tn/yr ($5.4bn). It would add to Indonesia's supply controls and lift export costs.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25690346"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "red"
+            ],
+            "headline": "Atlantic coal futures fall after the US midterm results",
+            "n": 9,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "API 2 fell an average $3.72/t (December $137.05/t) and Richards Bay physical fell $2.67 to $128.08/t as Middle East risk premiums eased.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25674229"
+          }
+        ],
+        "signal": "Mixed Signals"
+      },
+      {
+        "date": "2026-11-05",
+        "dateLabel": "5 November 2026",
+        "netView": "Quota and DSI uncertainty, Chinese winter demand and India's restocking support Indonesian coal; the post-US-election energy sell-off caps upside.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Indonesian low-CV offers steady on China winter demand",
+            "n": 1,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "Cold weather lifted Yudean tender offers for Dec GAR 4,200 to $80.75-81.25/t fob Kalimantan; sellers hold back January laycans pending 2027 RKAB.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25680052"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Weak Chinese demand cuts Indonesia's Sep exports",
+            "n": 2,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "Exports fell 20% y/y to 36.3mn t; shipments to China dropped 37% to 12.1mn t. India rose 20% m/m, and tight RKAB controls still limit supply.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25672413"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "India targets 55mn t power-plant coal stocks by Mar 2027",
+            "n": 3,
+            "newsDate": "4 Nov",
+            "source": "SMM",
+            "summary": "Stocks are about 18mn t, roughly six days' burn. Coal India and the railways are raising dispatches; industrial users face tighter domestic supply.",
+            "url": "https://news.metal.com/newscontent/104205164-smm-coal-flash-india-targets-tripling-power-plant-coal-stocks-to-55-million-tonnes-by-march-2027"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Indonesian power plants need 173.83mn t in 2027",
+            "n": 4,
+            "newsDate": "4 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "PLN needs 83.84mn t and private producers 75.99mn t (about 89mn t medium-rank, 76mn t low-rank); steady DMO demand absorbs low-CV supply.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/126697/pembangkit-pln-swasta-butuh-173-83-juta-ton-batu-bara-pada-2027"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "S Korea turns to long-haul coal as Indonesian supply tightens",
+            "n": 5,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "Sep imports fell 4.2% to 8mn t; Indonesian volumes dropped 40% y/y while South African, Colombian, Canadian and US coal gained share.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25671032"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "RBCT rail deliveries hold near record, stocks rise",
+            "n": 6,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "Rail deliveries of 1.42mn t lifted stocks to 4.59mn t; exports of 1.37mn t, led by India, add South African competition in Asia.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25680629"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Miners delay 2027 export contracts ahead of DSI",
+            "n": 7,
+            "newsDate": "4 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "Term contracts are on hold before exports must go through Danantara Sumberdaya Indonesia from 1 Jan; DSI says it will only verify contracts and fair value.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/126694/penambang-ramai-tunda-kontrak-ekspor-batu-bara-bos-dsi-respons"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "ESDM begins evaluating 2027 coal RKAB quotas",
+            "n": 8,
+            "newsDate": "4 Nov",
+            "source": "Bisnis.com",
+            "summary": "Quotas will be set to keep prices stable and secure DMO supply, and issued after applications close on 15 Nov; Argus reports over 1.25bn t applied for.",
+            "url": "https://ekonomi.bisnis.com/read/20261104/44/2018270/esdm-mulai-evaluasi-rkab-batu-bara-2027-ini-fokus-utamanya"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "red"
+            ],
+            "headline": "Coal futures fall on lower energy price expectations",
+            "n": 9,
+            "newsDate": "4 Nov",
+            "source": "Argus",
+            "summary": "API 2 fell $3.72/t on average (Dec $137.05/t); CIF ARA $138.25/t and API 4 Dec $123.85/t as risk premiums eased after the US election.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25674229"
+          }
+        ],
+        "signal": "Cautiously Bullish"
+      },
+      {
+        "date": "2026-11-04",
+        "dateLabel": "4 November 2026",
+        "netView": "Chinese winter tendering and tight Indonesian supply support prices; China's output push, India's record supply and large 2027 RKAB bids cap upside.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green"
+            ],
+            "headline": "Chinese tender wave lifts Indonesian coal activity",
+            "n": 1,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "At least six Chinese state utilities issued over 15 import tenders as northern China cools by 4-8°C; Huadian awarded GAR 4,200 at about $81.50/t fob Kalimantan.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25669622"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "China's imports of Indonesian coal stay below last year",
+            "n": 2,
+            "newsDate": "3 Nov",
+            "source": "Reuters",
+            "summary": "China took 14.13mn t from Indonesia in October vs 19.60mn t a year earlier as drought curbs barging; DBX sees November exports at 41.27mn t, down 16pc y/y.",
+            "url": "https://www.reuters.com/commentary/reuters-open-interest/chinas-steady-thermal-coal-imports-mask-supply-shifts-amid-el-nino-2026-11-03/"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Shanxi urges faster mine restarts for winter supply",
+            "n": 3,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "The NEA lets mines produce through December and encourages imports; power-plant stocks are about 210mn t, roughly 35 days of use.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25671018"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "Coal India posts record October supply of 70.3mn t",
+            "n": 4,
+            "newsDate": "3 Nov",
+            "source": "SMM",
+            "summary": "Supply rose 19pc y/y and production 19pc to 67.2mn t as utilities rebuild stocks, lowering India's near-term import need.",
+            "url": "https://news.metal.com/en/newscontent/104202049-coal-indias-october-coal-supply-rises-19-yoy-to-record-703-million-tonne"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "ESDM drafts rule to exclude captive coal from DMO",
+            "n": 5,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "Smelters' captive-plant sales would no longer count toward DMO, so more coal goes to PLN; likely to tighten mid-CV export availability more than price.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25669709"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "2027 RKAB applications exceed 1bn t",
+            "n": 6,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "About 1.25bn t filed by 571 firms, closing 15 Nov; ESDM will keep managing quotas to protect export prices, and DMO is to be at least 25pc.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25669711"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "HBA raised for most grades in 1H November",
+            "n": 7,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "HBA I is $97.85/t (+4pc), HBA II $69.28/t (+~5pc) and HBA III $46.64/t (+2.4pc); the headline HBA eased to $125.60/t.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25669473"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Coal exports to go through DSI only from 1 Jan 2027",
+            "n": 8,
+            "newsDate": "3 Nov",
+            "source": "CNBC Indonesia",
+            "summary": "Bahlil also banned routing exports through transit countries; ESDM estimates 50-60mn t now passes through Singapore.",
+            "url": "https://www.cnbcindonesia.com/news/20261103094419-4-781796/ekspor-batu-bara-lewat-dsi-mulai-1-januari-2027-ini-kata-bahlil"
+          },
+          {
+            "category": "Coal Prices Information",
+            "colors": [
+              "yellow",
+              "red"
+            ],
+            "headline": "API 2 futures lose ground, outlook still bullish",
+            "n": 9,
+            "newsDate": "3 Nov",
+            "source": "Argus",
+            "summary": "Futures fell $3.19/t on average and physical offers dropped from $146/t to $140.50/t; API 4 December was $125.90/t.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25664135"
+          }
+        ],
+        "signal": "Mixed Signals"
+      },
+      {
+        "date": "2026-11-03",
+        "dateLabel": "3 November 2026",
+        "netView": "Winter restocking in China, lower Indonesian export volumes and Korean term tenders support prices; Indian output recovery caps upside.",
+        "points": [
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Indonesia low-CV coal market activity stays subdued",
+            "n": 1,
+            "newsDate": "2 Nov",
+            "source": "Argus",
+            "summary": "Trading was slow at the start of the week. GAR 5,000 netbacks were $102.25-103.00/t fob Kalimantan and GAR 4,200 about $81/t, against $99/t assessed on 30 Oct.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25659008"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Indonesian coal export volume down 18.25% in Jan-Sep",
+            "n": 2,
+            "newsDate": "2 Nov",
+            "source": "Bloomberg Technoz",
+            "summary": "BPS data: volume fell to 327.72mn t from 400mn t, while value rose 11.99% to $25.67bn on higher prices.",
+            "url": "https://www.bloombergtechnoz.com/detail-news/126468/volume-ekspor-batu-bara-januari-september-2026-merosot-18-25"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "Cold weather to support China's coal market",
+            "n": 3,
+            "newsDate": "2 Nov",
+            "source": "Argus",
+            "summary": "Temperatures to fall 4-8°C on 4-7 Nov; Bohai Rim port stocks dropped to 24.51mn t from 25.31mn t, which may limit further price cuts.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25658060"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "red"
+            ],
+            "headline": "Coal India's supply rises to record high in October",
+            "n": 4,
+            "newsDate": "2 Nov",
+            "source": "Argus",
+            "summary": "Output reached 67.2mn t (+19% y/y) with a record 57.1mn t supplied to power plants; this may limit Indian import appetite.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25658039"
+          },
+          {
+            "category": "Global Supply - Demand",
+            "colors": [
+              "green",
+              "yellow"
+            ],
+            "headline": "S Korean Kospo seeks 3.9mn t high-CV thermal coal",
+            "n": 5,
+            "newsDate": "2 Nov",
+            "source": "Argus",
+            "summary": "Two term tenders of 1.95mn t each close on 5 Nov for NAR 5,400+ coal delivered 2027-31, rising from 150,000t in year one to 450,000 t/yr.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25661150"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "Indonesia to keep tight control over mining production",
+            "n": 6,
+            "newsDate": "2 Nov",
+            "source": "Argus",
+            "summary": "Quotas to stay tight; output is 567mn t (77% of target). Producers delay 2027 term deals pending RKAB; Indonesian media say higher 2027 quotas remain possible.",
+            "url": "http://direct.argusmedia.com/newsandanalysis/article/cs-25660288"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "DSI export mechanism nears end of transition period",
+            "n": 7,
+            "newsDate": "2 Nov",
+            "source": "SMM",
+            "summary": "DSI monitors coal export declarations without detaining vessels; coal impact seen as moderate, with price bands expected to follow ICI and HBA. Its 2027 role is under review.",
+            "url": "https://news.metal.com/newscontent/104191933-smm-analysis-dsi-export-reform-update-transition-period-nears-its-end-as-the-2027-operating-model-awaits-decision"
+          },
+          {
+            "category": "Regulation Related",
+            "colors": [
+              "yellow"
+            ],
+            "headline": "ESDM queries 50-60mn t of coal exports via Singapore",
+            "n": 8,
+            "newsDate": "2 Nov",
+            "source": "CNBC Indonesia",
+            "summary": "The minister ordered direct shipments to destination countries; no rules or timeline yet, so the effect on trade flows is unclear.",
+            "url": "https://www.cnbcindonesia.com/news/20261102162659-4-781620/ekspor-batu-bara-ri-yang-transit-di-singapura-bisa-sampai-60-juta-ton"
+          }
+        ],
+        "signal": "Mixed Signals"
+      }
+    ],
+    "source": "Daily Coal Market Brief (Argus & media Indonesia)"
+  }
+}
