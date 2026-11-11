@@ -1,0 +1,154 @@
+/* ==========================================================================
+   Tema "Glass" ala iOS — lapisan opsional di atas app.css.
+   Aktif bila <body class="glass">. Warna brand (oranye MMS) tetap.
+   Prinsip: latar berwarna lembut + panel tembus pandang (blur), tepi terang
+   1px, sorotan tipis di atas, bayangan halus, sudut lebih bulat.
+   ========================================================================== */
+body.glass {
+  --g-bg: rgba(255, 255, 255, 0.52);
+  --g-bg-strong: rgba(255, 255, 255, 0.72);
+  --g-edge: rgba(255, 255, 255, 0.75);
+  --g-line: rgba(35, 35, 35, 0.08);
+  --g-shadow: 0 8px 32px rgba(120, 72, 20, 0.10), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --g-hi: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --g-blur: blur(22px) saturate(180%);
+  --g-dark: rgba(22, 22, 26, 0.76);
+  --g-dark-tile: rgba(255, 255, 255, 0.08);
+  --r-lg: 20px;
+  --r-xl: 24px;
+  --r-md: 14px;
+  --r-sm: 12px;
+}
+
+/* Latar: gradasi hangat + "blob" warna supaya efek kaca terlihat */
+html:has(body.glass), body.glass { background: #fbefe2; }
+body.glass::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(42% 32% at 12% 8%, rgba(244, 146, 39, 0.55), transparent 70%),
+    radial-gradient(38% 30% at 92% 18%, rgba(255, 196, 120, 0.55), transparent 70%),
+    radial-gradient(45% 35% at 80% 72%, rgba(244, 120, 60, 0.32), transparent 70%),
+    radial-gradient(40% 32% at 10% 88%, rgba(255, 214, 160, 0.6), transparent 70%),
+    linear-gradient(180deg, #fff4e8 0%, #fde9d6 100%);
+}
+body.glass .app { background: transparent; }
+
+/* Panel kaca dasar */
+body.glass .card,
+body.glass .mod,
+body.glass .menu,
+body.glass .st-item,
+body.glass .st-pt,
+body.glass .st-key,
+body.glass .soon,
+body.glass .ic-table {
+  background: var(--g-bg);
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  border: 1px solid var(--g-edge);
+  box-shadow: var(--g-shadow), var(--g-hi);
+}
+body.glass .mod:active, body.glass .menu:active { background: var(--g-bg-strong); }
+
+/* Header: kaca tipis yang menempel di atas saat di-scroll */
+body.glass .hdr {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(255, 255, 255, 0.45);
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  border-bottom: 1px solid var(--g-edge);
+}
+body.glass .hdr-brand {
+  background: linear-gradient(135deg, rgba(244, 146, 39, 0.92), rgba(247, 168, 74, 0.78));
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  border-radius: 0 0 28px 28px;
+  box-shadow: 0 10px 30px rgba(244, 146, 39, 0.28), inset 0 -1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* Kartu gelap (HBA, brief terbaru): kaca gelap */
+body.glass .card.dark,
+body.glass .st-latest {
+  background: var(--g-dark);
+  -webkit-backdrop-filter: blur(26px) saturate(160%); backdrop-filter: blur(26px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 36px rgba(20, 12, 4, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+body.glass .tile-dark .n, body.glass .st-net, body.glass .st-when, body.glass .st-legend { color: #c4c6c9; }
+body.glass .tile-dark { background: var(--g-dark-tile); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: var(--r-md); }
+
+/* Tile terang, kotak acuan, isian */
+body.glass .tile-light,
+body.glass .ref,
+body.glass .field .box,
+body.glass .ic-table .th {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+body.glass .field .box { border-radius: var(--r-md); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.04); }
+body.glass .field .box:focus-within {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: var(--orange);
+  box-shadow: 0 0 0 4px rgba(244, 146, 39, 0.16);
+}
+body.glass .hma-main { background: rgba(254, 242, 228, 0.7); border: 1px solid rgba(255, 255, 255, 0.8); }
+body.glass .ref.used { background: rgba(254, 242, 228, 0.85); }
+
+/* Info & pill: kaca tipis berwarna */
+body.glass .info { background: rgba(254, 242, 228, 0.6); border: 1px solid rgba(255, 255, 255, 0.7); }
+body.glass .info.ok { background: rgba(232, 246, 238, 0.7); }
+body.glass .info.warn { background: rgba(253, 236, 236, 0.7); }
+body.glass .pill { background: rgba(255, 255, 255, 0.6); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: var(--g-hi); }
+
+/* Segmented control ala iOS: alur kaca + "jempol" putih */
+body.glass .seg {
+  background: rgba(118, 118, 128, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+}
+body.glass .seg button { transition: background .2s, color .2s, box-shadow .2s; }
+body.glass .seg button.on {
+  background: rgba(255, 255, 255, 0.95); color: var(--ink);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10), 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+/* Kartu hasil: kaca oranye */
+body.glass .result,
+body.glass .st-signal {
+  background: linear-gradient(140deg, rgba(244, 146, 39, 0.9), rgba(246, 166, 72, 0.78));
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 12px 32px rgba(244, 146, 39, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+body.glass .result .formula { background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.25); }
+
+/* Tombol */
+body.glass .btn { border-radius: 16px; }
+body.glass .btn.dark { background: rgba(28, 28, 32, 0.86); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+body.glass .btn.light {
+  background: rgba(255, 255, 255, 0.6); border: 1px solid rgba(255, 255, 255, 0.85);
+  -webkit-backdrop-filter: var(--g-blur); backdrop-filter: var(--g-blur);
+  box-shadow: var(--g-shadow), var(--g-hi);
+}
+body.glass .fx-swap { background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: var(--g-hi); }
+body.glass .ic-chip { background: rgba(255, 255, 255, 0.5); border-color: rgba(255, 255, 255, 0.8); }
+body.glass .ic-chip.on { background: rgba(255, 255, 255, 0.9); border-color: var(--c); }
+
+/* Navigasi bawah: tab bar kaca yang melayang */
+body.glass .app { padding-bottom: calc(var(--nav-h) + 28px + env(safe-area-inset-bottom)); }
+body.glass .nav {
+  bottom: calc(12px + env(safe-area-inset-bottom) * .5);
+  width: calc(100% - 24px); max-width: calc(var(--app-w) - 24px);
+  padding: 8px 4px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: blur(24px) saturate(190%); backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 34px rgba(80, 48, 12, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+body.glass .nav a { border-radius: 22px; padding: 6px 0; transition: background .2s; }
+body.glass .nav a.active { background: rgba(244, 146, 39, 0.14); }
+
+/* Peramban tanpa backdrop-filter: panel dibuat lebih pekat agar tetap terbaca */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body.glass .card, body.glass .mod, body.glass .menu, body.glass .st-item, body.glass .st-pt,
+  body.glass .nav, body.glass .hdr { background: rgba(255, 255, 255, 0.92); }
+  body.glass .card.dark, body.glass .st-latest { background: rgba(35, 35, 35, 0.95); }
+}
